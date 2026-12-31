@@ -106,3 +106,18 @@ Static website with informational pages, forms and social media content.
 </p>
 
 </div>
+
+<div align="center">
+
+## Contact me
+
+<p>
+  <a href="https://www.linkedin.com/in/davidgiraldoa"><img src="https://svgl.app/library/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="36" height="36"></a>&nbsp;
+  <a href="https://github.com/davidegiag"><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/github_dark.svg"><img src="https://svgl.app/library/github_light.svg" alt="GitHub" title="GitHub" width="36" height="36"></picture></a>
+</p>
+
+[linkedin.com/in/davidgiraldoa](https://www.linkedin.com/in/davidgiraldoa) | [github.com/davidegiag](https://github.com/davidegiag)
+
+<sub>Logos from [SVGL](https://svgl.app), [Devicon](https://devicon.dev) and [Simple Icons](https://simpleicons.org).</sub>
+
+</div>
