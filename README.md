@@ -34,7 +34,7 @@ Internal application for my own workshop. It brings together orders, payments, q
   <a href="https://vite.dev/"><img src="https://svgl.app/library/vite.svg" alt="Vite" title="Vite" width="28" height="28"></a>&nbsp;
   <a href="https://tailwindcss.com/"><img src="https://svgl.app/library/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="28" height="28"></a>&nbsp;
   <a href="https://supabase.com/"><img src="https://svgl.app/library/supabase.svg" alt="Supabase" title="Supabase" width="28" height="28"></a>&nbsp;
-  <a href="https://vitest.dev/"><img src="https://svgl.app/library/vitest.svg" alt="Vitest" title="Vitest" width="28" height="28"></a>&nbsp;
+  <a href="https://vitest.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="28" height="28"></a>&nbsp;
   <a href="https://testing-library.com/"><img src="https://cdn.simpleicons.org/testinglibrary/E33332" alt="Testing Library" title="Testing Library" width="28" height="28"></a>
 </p>
 
@@ -52,7 +52,7 @@ Static website with informational pages, forms and social media content.
   <a href="https://www.typescriptlang.org/"><img src="https://svgl.app/library/typescript.svg" alt="TypeScript" title="TypeScript" width="28" height="28"></a>&nbsp;
   <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://svgl.app/library/css.svg" alt="CSS" title="CSS" width="28" height="28"></a>&nbsp;
   <a href="https://playwright.dev/"><img src="https://svgl.app/library/playwright.svg" alt="Playwright" title="Playwright" width="28" height="28"></a>&nbsp;
-  <a href="https://vitest.dev/"><img src="https://svgl.app/library/vitest.svg" alt="Vitest" title="Vitest" width="28" height="28"></a>
+  <a href="https://vitest.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="28" height="28"></a>
 </p>
 
 <div align="center">
@@ -83,7 +83,7 @@ Static website with informational pages, forms and social media content.
 **Testing**
 
 <p>
-  <a href="https://vitest.dev/"><img src="https://svgl.app/library/vitest.svg" alt="Vitest" title="Vitest" width="36" height="36"></a>&nbsp;
+  <a href="https://vitest.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="36" height="36"></a>&nbsp;
   <a href="https://testing-library.com/"><img src="https://cdn.simpleicons.org/testinglibrary/E33332" alt="Testing Library" title="Testing Library" width="36" height="36"></a>&nbsp;
   <a href="https://playwright.dev/"><img src="https://svgl.app/library/playwright.svg" alt="Playwright" title="Playwright" width="36" height="36"></a>
 </p>
